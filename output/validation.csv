@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,2122.22,2122.22,PASS,recommendations.ipynb Cell 7; matches Cell 3
+T02,Missing or empty input,ValueError: input has no rows,ValueError: input has no rows,PASS,recommendations.ipynb Cell 7 (empty table)
+T03,Constraint violation (reduction 150%),ValueError: reduction must be between 0 and 1,ValueError: reduction must be between 0 and 1,PASS,recommendations.ipynb Cell 7
+T04,Reconciliation to Task 02 gross profit,244662.88,244662.88,PASS,recommendations.ipynb Cell 7; Task 02 analysis
